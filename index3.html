@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            text-align: center;
+        }
+        .register{
+            display:flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 50px;
+            flex-wrap: wrap;
+        }
+        .now{
+            width: 25%;
+            box-shadow: 0px 10px 20px grey;
+            transition: transform 0.2s;
+            background: linear-gradient(to right,lightgrey,white);
+        }
+        .now:hover{
+            transform: scale(1.04);
+        }
+        button{
+            font-size: 20PX;
+            border-color: white;
+            border-radius: 5%;
+        }
+        button:hover{
+            background-color: orange;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="register">
+        <div class="now">
+            <h1>REGISTRATION NOW</h1>
+        <p>NAME:</p>
+   <input type="placeholder" placeholder="enter your name">
+   <p>EMAIL:</p>
+   <input type="email" placeholder="abcd@gamil.com">
+   <p>AGE:</p>
+   <input type="number" placeholder="enter you age">
+   <p>GENDER:</p>
+   <p><input type="checkbox">MALE</p>
+   </p><input type="checkbox">FEMALE</p>
+   <p>MOBILE NO.:</p>
+   <input type="placeholder" placeholder="91+" value="91" maxlength="12">
+   <p>ADDRESS:</p>
+   <input type="placeholder" placeholder="enter your address"><br>
+   <br><button onclick="profile()">SUBMIT</button>
+   </div>
+    </div>
+    <script>
+        function profile(){
+            alert("REGISTRATION SUCCESSFULLY🎉")
+        }
+    </script>
+</body>
+</html>

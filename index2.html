@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0%;
+            background: linear-gradient(to left,white,lightgrey,white,lightgrey,white,lightgrey,white);
+        }
+        header{
+            /*background: linear-gradient(to right,lightpink,white,lightblue);*/
+            color: silver;
+            padding: 15px;
+            text-align: center;
+            border-radius: 50px;
+            animation: colorchange 3s infinite;
+        }
+        @keyframes colorchange {
+            0%{
+                background: linear-gradient(to right,lightpink,white);
+            }
+            20%{
+                background: linear-gradient(to left,lightblue,white);
+            }
+            40%{
+                background: linear-gradient(to right,lightgrey,white );
+            }
+            60%{
+                background: linear-gradient(to left,lightpink,white);
+            }
+            80%{
+                background: linear-gradient(to left,lightblue,white);
+            }
+            100%{
+                background: linear-gradient(to left,lightgrey,white);
+            }
+        }
+        .search{
+            text-align: center;
+            margin-top: 10px;
+            border-radius: 50px;
+            padding: 10px;
+            
+        }
+        .search input{
+            width: 25%;
+            font-size: 17px;
+            border-color: aliceblue;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .search button{
+            cursor: pointer;
+        }
+        .search button:hover{
+           background: linear-gradient(to right,lightgrey,white);
+        }
+        /*header:hover{
+            background: linear-gradient(to right,lightblue,white,lightpink);
+        }*/
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+        .product{
+            background: linear-gradient(to right,lightgrey,white);
+            color: black;
+            padding: 20px;
+            width: 220px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px grey;
+            transition: transform 0.2s;
+        }
+        .product:hover{
+            transform: scale(1.03);
+
+        }
+        .product img{
+            width: 100%;
+            border-radius: 10px;
+        }
+        .price{
+            color: #000;
+            font-weight: bold;
+        }
+        .input{
+            width: 50px;
+            padding: 10px;
+            margin: 10px;
+        }
+        button{
+            background-color: aliceblue;
+            color: #000;
+            border: none;
+            border-radius: 5px;
+            padding: 5px 10px;
+        }
+        button:hover{
+            background: linear-gradient(to right,lightgrey,white);
+        }
+        .cart_box{
+            display: none;
+            width: 200px;
+            background: linear-gradient(to right,lightgrey,white);
+            padding: 20px;
+            margin: 20px auto;
+            box-shadow: 0px 10px 20px rgb(60, 57, 57);
+            text-align: center;
+        }
+        .cart_box button{
+            padding-left: 30px;
+            padding-right: 30px;
+        }
+        .cart_box button:hover{
+           background: linear-gradient(to right,orange,white);
+        }
+        .cart{
+            text-align:  right;
+            margin: 10px;
+
+        }
+        .cart button{
+            font-size: 30px; 
+            border-radius: 100%;
+        }
+        .cart button:hover{
+            background: linear-gradient(to right,lightgrey,white);
+        }
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>😺  DOREMON POCKET</h1>
+    </header>  
+    <div class="search">
+        <input type="text" placeholder="search product...">
+       <button>🔍</button>
+    </div>
+    <div class="cart">
+    <button onclick="location.href='index3.html'">👤</button><button onclick="toggleCart()">🛒</button>
+    </div>
+        <div class="container">
+            <div class="product">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.i5Zn-Wwixm5se69lpTUZ6QHaHd?rs=1&pid=ImgDetMain&o=7&rm=3" alt="product">
+            <h3>BAMBOO-COPTER</h3>
+            <p class="price">₹9</p>
+            <input type="number" value="1" min="1">
+            <button onclick="addToCart(this)">Add to cart</button><button  onclick="location.href='index4.html'"  style="background-color: orange;">BUY</button>
+            </div>
+            <div class="product">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.vxLeA2U3L-2DdC2P1ZRXsAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="product">
+            <h3>BIG LIGHT</h3>
+            <p class="price">₹9</p>
+            <input type="number" value="1" min="1">
+            <button onclick="addToCart(this)">Add to cart</button><button onclick="location.href='index5.html'" style="background-color: orange;">BUY</button>
+            </div>
+            <div class="product">
+            <img src="https://lh6.googleusercontent.com/_k-zdTjSD5bc/TaJaUGgDC_I/AAAAAAAAAJ8/qe72ujgSPsM/w1200-h630-p-k-no-nu/doraemon-papercraft-anywhere-door.jpg" alt="product">
+            <h3>ANYWHERE DOOR</h3>
+            <p class="price">₹9</p>
+            <input type="number" value="1" min="1">
+            <button onclick="addToCart(this)">Add to cart</button><button onclick="location.href='index6.html'" style="background-color: orange;">BUY</button>
+        </div>
+        <div class="product">
+            <img src="https://ih1.redbubble.net/image.3009981407.5367/flat%2C750x%2C075%2Cf-pad%2C750x1000%2Cf8f8f8.jpg" alt="product">
+            <h3>MEMORY BREAD</h3>
+            <p class="price">₹9</p>
+            <input type="number" value="1" min="1">
+           <button onclick="addToCart(this)">Add to cart</button><button onclick="location.href='index7.html'" style="background-color: orange;">BUY</button>
+              </div>
+        <div class="product">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.vcOtl_ae8K9Otm5SADm9TQHaEf?w=820&h=497&rs=1&pid=ImgDetMain&o=7&rm=3" alt="product">
+            <h3>TIME MACHINE</h3>
+            <p class="price">₹9</p>
+            <input type="number" value="1" min="1">
+            <button onclick="addToCart(this)">Add to cart</button><button onclick="location.href='index8.html'" style="background-color: orange;">BUY</button>
+        </div>
+        <div class="product">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.C1lHuC41d0yIqOEnyNQKMwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="product">
+            <h3>SMALL LIGHT</h3>
+            <p class="price">₹19</p>
+            <input type="number" value="1" min="1">
+            <button onclick="addToCart(this)">Add to cart</button><button onclick="location.href='index9.html'" style="background-color: orange;">BUY</button>
+        </div>
+        <div class="product">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.ez-bC0yTjdA1Tc0RzIU5MAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="product">
+            <h3>TRANSLATION JELLY</h3>
+            <p class="price">₹19</p>
+            <input type="number" value="1" min="1">
+            <button onclick="addToCart(this)">Add to cart</button><button onclick="location.href='index10.html'" style="background-color: orange;">BUY</button>
+        </div>
+        <div class="product">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.F3TYO7OA8VXWiouQ07n1pwHaDa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="product">
+            <h3>INVISIBLE CLOAK</h3>
+            <p class="price">₹19</p>
+            <input type="number" value="1" min="1">
+            <button onclick="addToCart(this)">Add to cart</button><button onclick="location.href='index11.html'" style="background-color: orange;">BUY</button>
+        </div>
+        <div class="product">
+            <img src="https://media.baamboozle.com/uploads/images/124918/1612084716_24280" alt="product">
+            <h3>DRESS-UP CAMERA</h3>
+            <p class="price">₹19</p>
+            <input type="number" value="1" min="1">
+            <button onclick="addToCart(this)">Add to cart</button><button onclick="location.href='index12.html'" style="background-color: orange;">BUY</button>
+        </div>
+        <div class="product">
+            <img src="https://th.bing.com/th/id/R.4c429d0defe00078490d2f02f89a818a?rik=9oornORYzUkfbg&riu=http%3a%2f%2fmoshimodogu.com%2f_img%2fcut%2fgulliver-tunnel.png&ehk=TPntFt7%2fJNyWvg3pVpw28akXcYYdI2Cfw49TBJ2YQJA%3d&risl=&pid=ImgRaw&r=0" alt="product">
+            <h3>GULLIVER TUNNEL</h3>
+            <p class="price">₹19</p>
+            <input type="number" value="1" min="1">
+            <button onclick="addToCart(this)">Add to cart</button><button onclick="location.href='index13.html'" style="background-color: orange;">BUY</button>
+        </div>
+    </div>
+   <div class="cart_box" id="cartbox">
+    <h2>your Cart</h2>
+<ul id="cart"></ul>
+<button>Continue</button>
+</div>
+   <script>
+    function addToCart(button) {
+
+    let productBox = button.parentElement;
+
+    let productName = productBox.querySelector("h3").innerText;
+    let productPrice = productBox.querySelector(".price").innerText;
+    let quantity = productBox.querySelector("input").value;
+
+    let cart = document.getElementById("cart");
+
+    let li = document.createElement("li");
+    li.innerText = productName + " - " + productPrice + " x " + quantity;
+
+    cart.appendChild(li);
+
+    alert("Item Added to Cart successfully ✅");
+}
+</script>
+    <script>
+function toggleCart(){
+    let cartbox= document.getElementById("cartbox");
+    if(cartbox.style.display==="none"){
+        cartbox.style.display="block";
+    }else{
+        cartbox.style.display="none";
+    }
+}
+</script>
+</body>
+</html>

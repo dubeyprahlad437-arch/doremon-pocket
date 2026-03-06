@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            text-align: center;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+        .buy{
+            
+            box-shadow: 0px 10px 20px grey;
+            transition: transform 0.4s;
+            
+
+        }
+        .buy img{
+            width: 300px;
+            height: 270px;
+            padding: 50px;
+            border-radius: 10%;
+        }
+        .buy:hover{
+            transform: scale(1.04);
+        }
+        button{
+            font-size: 20px;
+            border-radius: 5%;
+            border-color: white;
+
+        }
+        button:hover{
+            background-color: orange;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="buy">
+            <h1>PAY NOW</h1>
+            <img src="https://www.qr-code-generator.com/wp-content/themes/qr/new_structure/assets/media/images/api_page/qrcodes/bw/Api_page_-_QR-Code-Generator_com-3.png" alt="show image">
+            <h3>TOTAL PAY: ₹ 9</h3>
+            <button onclick="pay()">PAY ₹9</button><button onclick="location.href='index2.html'" style="background-color: orange;">GO TO SHOP</button>
+        </div>
+    </div>
+    <script>
+        
+        function pay(){
+            alert("payment successfully ☑️")
+        }
+    </script>
+</body>
+</html>
